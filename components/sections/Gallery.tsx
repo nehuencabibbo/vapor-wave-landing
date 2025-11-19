@@ -8,7 +8,7 @@ const artworks = [
     title: "HELIOS_BUST",
     ext: ".OBJ",
     subtitle: "大理石の夢",
-    img: "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?q=80&w=800&auto=format&fit=crop", // Neon fluid/abstract
+    img: "https://images.unsplash.com/photo-1574352066332-55a54e8863d9?q=80&w=800&auto=format&fit=crop", // Classical Statue
     category: "RENDER"
   },
   {
@@ -24,7 +24,7 @@ const artworks = [
     title: "DATA_LAKE",
     ext: ".WAV",
     subtitle: "データレイク",
-    img: "https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?q=80&w=800&auto=format&fit=crop", // Rain
+    img: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=800&auto=format&fit=crop", // Network/Abstract
     category: "AUDIO_VIS"
   },
   {
@@ -32,7 +32,7 @@ const artworks = [
     title: "SYSTEM_32",
     ext: ".EXE",
     subtitle: "致命的なエラー",
-    img: "https://images.unsplash.com/photo-1614726365723-49cfae9278fd?q=80&w=800&auto=format&fit=crop", // Glitch
+    img: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=800&auto=format&fit=crop", // Circuit Board
     category: "GLITCH"
   },
   {
@@ -40,7 +40,7 @@ const artworks = [
     title: "MALL_SOFT",
     ext: ".MP3",
     subtitle: "ショッピング",
-    img: "https://images.unsplash.com/photo-1519608487953-e999c9cdc481?q=80&w=800&auto=format&fit=crop", // Mall/Architecture
+    img: "https://images.unsplash.com/photo-1559163263-e31c2a5e1895?q=80&w=800&auto=format&fit=crop", // Pastel Palms
     category: "LIMINAL"
   },
   {
